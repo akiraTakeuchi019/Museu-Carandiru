@@ -1,0 +1,39 @@
+/* Corrigido: Seletor de corpo único */
+body {
+    background-color: #F4F0EA;
+    font-family: sans-serif; /* Corrigido: sintaxe da fonte */
+}
+
+header {
+    margin: 0;
+    color: #798252;
+}
+/* Corrigido: background-color estava com dois pontos no lugar errado */
+nav {
+    background-color: #798252;
+}
+img.imagem {
+    float: right;
+    margin: right 25px; }
+a {
+    color: #798252;
+}
+/* Corrigido: Juntei as propriedades da lista em um lugar só */
+ul {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column; 
+}
+/* COMO MODIFICAR UMA CLASSE ESPECÍFICA:
+   Use o ponto (.) e o nome da classe. Não use espaços ou traços soltos. 
+*/
+
+.navegação {
+    color:white;
+}
+.IMG-MAPA{
+    display: flex;
+    justify-content: flex-start;
+    justify-content: flex-end;
+    justify-content: space-evenly;
+}
